@@ -1,4 +1,20 @@
-max-radius: 40
+# BuilderSuite - configuracion
+max-radius: 40          # radio maximo de brochas
 max-blocks-per-edit: 300000
-max-radius-mountain: 120   # cordillera: hasta 1.8x
-max-blocks-mountain: 2000000
+# Paletas: BLOQUE:peso. El orden es de ABAJO hacia ARRIBA (para el modo degradado).
+palettes:
+  medieval: [STONE_BRICKS:6, MOSSY_STONE_BRICKS:2, CRACKED_STONE_BRICKS:2, COBBLESTONE:1]
+  castillo_oscuro: [DEEPSLATE_BRICKS:5, CRACKED_DEEPSLATE_BRICKS:2, POLISHED_BLACKSTONE_BRICKS:2, BLACKSTONE:1]
+  scifi: [WHITE_CONCRETE:4, LIGHT_GRAY_CONCRETE:3, QUARTZ_BLOCK:2, SMOOTH_QUARTZ:2, CYAN_CONCRETE:1]
+  futurista_negro: [BLACK_CONCRETE:5, GRAY_CONCRETE:3, POLISHED_DEEPSLATE:2, BLUE_CONCRETE:1]
+  suelo_bosque: [GRASS_BLOCK:6, MOSS_BLOCK:2, PODZOL:2, COARSE_DIRT:1]
+  roca_natural: [STONE:5, ANDESITE:3, COBBLESTONE:2, MOSSY_COBBLESTONE:1, TUFF:1]
+  desierto: [SAND:6, SANDSTONE:3, SMOOTH_SANDSTONE:1, CUT_SANDSTONE:1]
+  nieve: [SNOW_BLOCK:6, PACKED_ICE:1, STONE:1]
+  madera_rustica: [SPRUCE_PLANKS:4, OAK_PLANKS:3, DARK_OAK_PLANKS:2, STRIPPED_OAK_LOG:1]
+  nether: [NETHERRACK:6, CRIMSON_NYLIUM:2, BLACKSTONE:2, MAGMA_BLOCK:1]
+  degradado_gris: [WHITE_CONCRETE:1, LIGHT_GRAY_CONCRETE:1, GRAY_CONCRETE:1, BLACK_CONCRETE:1]
+  degradado_atardecer: [YELLOW_CONCRETE:1, ORANGE_CONCRETE:1, RED_CONCRETE:1, PURPLE_CONCRETE:1, BLUE_CONCRETE:1]
+guard:
+  # Comandos que los jugadores SIN buildersuite.guard.cmdbypass no pueden usar
+  blocked-commands: [op, deop, stop, reload, restart, ban, ban-ip, pardon, whitelist, "//regen", "//schem"]

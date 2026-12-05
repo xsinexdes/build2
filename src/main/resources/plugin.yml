@@ -1,20 +1,29 @@
-name: BuilderNature
+name: BuilderSuite
 version: ${project.version}
-main: com.aetheria.buildernature.BuilderNature
+main: com.aetheria.buildersuite.BuilderSuite
 api-version: '1.21'
-softdepend: [BuilderSuite]
-description: Stamps (copiar arboles/rocas y pegarlos como brocha) y MountainForge (generador de montanas)
+description: Herramientas de construccion con menus (BuilderKit, TerraBrush, Dimensiones, BuildGuard)
 commands:
-  bnature:
+  builder:
     description: Menu principal
-    aliases: [bn]
-  stamp:
-    description: Stamps
-    aliases: [stamps]
-  mountain:
-    description: Generador de montanas
-    aliases: [montana, mountains]
-  nundo:
-    description: Deshacer ultima accion de BuilderNature
+    aliases: [bs, builders]
+  bkit:
+    description: Brocha de bloques
+  terra:
+    description: TerraBrush
+  dim:
+    description: Dimensiones
+    aliases: [dimension, dimensiones]
+  guard:
+    description: Proteccion de obras
+    aliases: [bguard]
+  btools:
+    description: Herramientas rapidas
+  bundo:
+    description: Deshacer ultima accion de brocha
 permissions:
-  buildernature.use: { default: op }
+  buildersuite.use: { default: op }
+  buildersuite.dim: { default: op }
+  buildersuite.guard: { default: op }
+  buildersuite.guard.bypass: { default: op }
+  buildersuite.guard.cmdbypass: { default: op }

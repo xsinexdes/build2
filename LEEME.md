@@ -1,6 +1,12 @@
-# BuilderNature (Paper 1.21.1)
-- /stamp: Tijeras de copia (click derecho en un TRONCO = copia el arbol entero; o 2 esquinas) + Brocha de stamps. Giro, hundir, adaptar al suelo, pendiente maxima.
-- /mountain: formas Pico/Macizo/Cordillera/Meseta/Volcan, estilos Alpina/Nevada/Desierto/Volcanica/Bosque, previsualizacion. Se construye por partes. 
-- /bn menu, /nundo deshacer. Permiso: buildernature.use (op por defecto).
-- Si BuilderSuite esta instalado, respeta sus zonas protegidas (BuildGuard).
-Compilar: Maven + Java 21 (mvn package) o el COMPILAR_JARS.bat del servidor.
+# BuilderSuite (Paper 1.21.1)
+Plugin con menus de cofre (brochas, terreno, dimensiones, proteccion). Stamps y montanas estan en el plugin aparte BuilderNature. Sube esta carpeta a GitHub (rama main): Actions compila `BuilderSuite-1.0.0.jar` (Artifacts). Ponlo en /plugins.
+
+Comandos: /builder (/bs) menu principal · /bkit · /terra · /dim · /guard · /btools · /bundo
+- BuilderKit: Brocha (blaze rod). Paletas, forma, radio, modos Aleatorio/Degradado/Manchas, hueco, paleta desde tu hotbar.
+- TerraBrush: Pala dorada. Colina/hoyo, subir, bajar, suavizar, aplanar, erosionar, arboles, rocas, flores. Click izq = invertir.
+- Dimensiones: crea mundos VOID/FLAT/NORMAL/LARGE/AMPLIFIED con reglas (dia/noche, clima, mobs, fuego, PvP, borde, hora fija).
+- BuildGuard: zonas protegidas (varita palo), mundo entero, confiables, historial de bloques (modo inspeccion), comandos bloqueados.
+- Todo se deshace con /bundo (30 pasos por jugador). Paletas y comandos bloqueados en config.yml.
+Permisos: buildersuite.use / .dim / .guard / .guard.bypass / .guard.cmdbypass (por defecto op).
+NOTA: no se pudo compilar aqui (sin acceso al API de Paper). Si Actions marca un error, pegame el log y lo corrijo.
+
