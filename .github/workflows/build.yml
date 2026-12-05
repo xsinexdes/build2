@@ -1,4 +1,4 @@
-name: Build BuilderNature
+name: Build BuilderSuite
 on:
   push: { branches: [main] }
   workflow_dispatch:
@@ -11,4 +11,5 @@ jobs:
         with: { distribution: temurin, java-version: 21, cache: maven }
       - run: mvn -B package
       - uses: actions/upload-artifact@v4
-        with: { name: BuilderNature, path: target/BuilderNature-*.jar }
+        with: { name: BuilderSuite, path: target/BuilderSuite-*.jar }
+
