@@ -1,0 +1,4 @@
+max-radius: 40
+max-blocks-per-edit: 300000
+max-radius-mountain: 120   # cordillera: hasta 1.8x
+max-blocks-mountain: 2000000

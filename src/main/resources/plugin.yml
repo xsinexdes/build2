@@ -1,0 +1,20 @@
+name: BuilderNature
+version: ${project.version}
+main: com.aetheria.buildernature.BuilderNature
+api-version: '1.21'
+softdepend: [BuilderSuite]
+description: Stamps (copiar arboles/rocas y pegarlos como brocha) y MountainForge (generador de montanas)
+commands:
+  bnature:
+    description: Menu principal
+    aliases: [bn]
+  stamp:
+    description: Stamps
+    aliases: [stamps]
+  mountain:
+    description: Generador de montanas
+    aliases: [montana, mountains]
+  nundo:
+    description: Deshacer ultima accion de BuilderNature
+permissions:
+  buildernature.use: { default: op }
